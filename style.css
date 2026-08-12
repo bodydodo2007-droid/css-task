@@ -1,0 +1,227 @@
+/* ===================
+   Element Selector
+=================== */
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+h1,h2,p{
+    margin:10px 0;
+}
+
+/* ===================
+   Navbar
+=================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#222;
+    color:white;
+
+    padding:15px 40px;
+
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:gold;
+}
+
+/* ===================
+   Hero Section
+=================== */
+
+.hero{
+
+    height:350px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    background-image:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* ===================
+   Profile
+=================== */
+
+.profile-section{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:40px 0;
+}
+
+.profile-card{
+
+    width:350px;
+    height:auto;
+
+    background:white;
+
+    padding:25px;
+    margin:20px;
+
+    border:3px solid #0077cc;
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.profile-card img{
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    border:4px solid #0077cc;
+}
+
+/* ===================
+   Skills
+=================== */
+
+.skills{
+
+    padding:40px;
+
+    background:#dfefff;
+
+    border-top:3px solid #0077cc;
+    border-bottom:3px solid #0077cc;
+
+    text-align:center;
+}
+
+.skills-container{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+
+    gap:20px;
+}
+
+.skill-card{
+
+    width:140px;
+
+    padding:20px;
+
+    background:white;
+
+    border:2px solid #0077cc;
+    border-radius:10px;
+
+    font-weight:bold;
+}
+
+/* ===================
+   Contact
+=================== */
+
+.contact{
+
+    padding:40px;
+
+    text-align:center;
+
+    background:#ffffff;
+
+    border:2px solid gray;
+
+    margin:40px;
+}
+
+/* ===================
+   Footer
+=================== */
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+/* ===================
+   ID Selector
+=================== */
+
+#contact{
+
+    line-height:1.8;
+}
+
+/* ===================
+   Descendant Selector
+=================== */
+
+.profile-card p{
+
+    color:#666;
+}
+
+/* ===================
+   Grouping Selector
+=================== */
+
+h1,h2{
+
+    font-weight:bold;
+    text-decoration:none;
+}
